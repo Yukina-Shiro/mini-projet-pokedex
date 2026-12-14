@@ -1,0 +1,1716 @@
+{
+ "types": [
+  {
+   "id": 1,
+   "nom": "Normal",
+   "nom_en": "Normal"
+  },
+  {
+   "id": 2,
+   "nom": "Combat",
+   "nom_en": "Fighting"
+  },
+  {
+   "id": 3,
+   "nom": "Vol",
+   "nom_en": "Flying"
+  },
+  {
+   "id": 4,
+   "nom": "Poison",
+   "nom_en": "Poison"
+  },
+  {
+   "id": 5,
+   "nom": "Sol",
+   "nom_en": "Ground"
+  },
+  {
+   "id": 6,
+   "nom": "Roche",
+   "nom_en": "Rock"
+  },
+  {
+   "id": 7,
+   "nom": "Insecte",
+   "nom_en": "Bug"
+  },
+  {
+   "id": 8,
+   "nom": "Spectre",
+   "nom_en": "Ghost"
+  },
+  {
+   "id": 9,
+   "nom": "Acier",
+   "nom_en": "Steel"
+  },
+  {
+   "id": 10,
+   "nom": "Feu",
+   "nom_en": "Fire"
+  },
+  {
+   "id": 11,
+   "nom": "Eau",
+   "nom_en": "Water"
+  },
+  {
+   "id": 12,
+   "nom": "Plante",
+   "nom_en": "Grass"
+  },
+  {
+   "id": 13,
+   "nom": "Électrik",
+   "nom_en": "Electric"
+  },
+  {
+   "id": 14,
+   "nom": "Psy",
+   "nom_en": "Psychic"
+  },
+  {
+   "id": 15,
+   "nom": "Glace",
+   "nom_en": "Ice"
+  },
+  {
+   "id": 16,
+   "nom": "Dragon",
+   "nom_en": "Dragon"
+  },
+  {
+   "id": 17,
+   "nom": "Ténèbres",
+   "nom_en": "Dark"
+  },
+  {
+   "id": 18,
+   "nom": "Fée",
+   "nom_en": "Fairy"
+  }
+ ],
+ "efficacite": [
+  {
+   "attaquant": "Normal",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Vol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Poison",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Roche",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Spectre",
+   "multiplicateur": 0.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Acier",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Feu",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Plante",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Dragon",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Normal",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Normal",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Vol",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Poison",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Roche",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Insecte",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Spectre",
+   "multiplicateur": 0.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Acier",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Feu",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Plante",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Psy",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Glace",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Dragon",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Combat",
+   "defenseur": "Fée",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Combat",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Vol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Poison",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Roche",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Insecte",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Acier",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Feu",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Plante",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Électrik",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Dragon",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Vol",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Vol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Poison",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Sol",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Roche",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Spectre",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Acier",
+   "multiplicateur": 0.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Feu",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Plante",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Dragon",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Poison",
+   "defenseur": "Fée",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Vol",
+   "multiplicateur": 0.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Poison",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Roche",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Insecte",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Acier",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Feu",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Plante",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Électrik",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Dragon",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Sol",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Combat",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Vol",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Poison",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Sol",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Roche",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Insecte",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Acier",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Feu",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Plante",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Glace",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Dragon",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Roche",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Combat",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Vol",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Poison",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Roche",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Spectre",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Acier",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Feu",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Plante",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Psy",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Dragon",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Insecte",
+   "defenseur": "Fée",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Normal",
+   "multiplicateur": 0.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Vol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Poison",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Roche",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Spectre",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Acier",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Feu",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Plante",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Psy",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Dragon",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Spectre",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Vol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Poison",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Roche",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Acier",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Feu",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Eau",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Plante",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Électrik",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Glace",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Dragon",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Acier",
+   "defenseur": "Fée",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Vol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Poison",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Roche",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Insecte",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Acier",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Feu",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Eau",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Plante",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Glace",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Dragon",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Feu",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Vol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Poison",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Sol",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Roche",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Acier",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Feu",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Eau",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Plante",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Dragon",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Eau",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Vol",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Poison",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Sol",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Roche",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Insecte",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Acier",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Feu",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Eau",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Plante",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Dragon",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Plante",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Vol",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Poison",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Sol",
+   "multiplicateur": 0.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Roche",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Acier",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Feu",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Eau",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Plante",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Électrik",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Dragon",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Électrik",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Combat",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Vol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Poison",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Roche",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Acier",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Feu",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Plante",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Psy",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Dragon",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 0.0
+  },
+  {
+   "attaquant": "Psy",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Vol",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Poison",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Sol",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Roche",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Acier",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Feu",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Eau",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Plante",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Glace",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Dragon",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Glace",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Combat",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Vol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Poison",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Roche",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Acier",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Feu",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Plante",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Dragon",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Dragon",
+   "defenseur": "Fée",
+   "multiplicateur": 0.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Combat",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Vol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Poison",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Roche",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Spectre",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Acier",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Feu",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Plante",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Psy",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Dragon",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Ténèbres",
+   "defenseur": "Fée",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Normal",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Combat",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Vol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Poison",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Sol",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Roche",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Insecte",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Spectre",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Acier",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Feu",
+   "multiplicateur": 0.5
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Eau",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Plante",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Électrik",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Psy",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Glace",
+   "multiplicateur": 1.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Dragon",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Ténèbres",
+   "multiplicateur": 2.0
+  },
+  {
+   "attaquant": "Fée",
+   "defenseur": "Fée",
+   "multiplicateur": 1.0
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+# Secrets
+.env
+.env.*
+
+# Préférences locales Claude Code (propres à chaque machine)
+.claude/settings.local.json
+
+# Dépendances & builds
+node_modules/
+__pycache__/
+.venv/
+venv/
+dist/
+build/
+
+# Système
+.DS_Store
+Thumbs.db

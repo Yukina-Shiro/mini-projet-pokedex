@@ -1,0 +1,17 @@
+{
+    "permissions": {
+      "deny": [
+        "Edit(./db/**)",
+        "Write(./db/**)",
+        "Edit(./donnees/**)",
+        "Write(./donnees/**)",
+        "Read(./.env)",
+        "Read(./.env.*)",
+        "Read(.env)"
+      ],
+      "ask": [
+        "Bash(git commit *)",
+        "Bash(git push *)"
+      ]
+    }
+  }
