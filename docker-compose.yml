@@ -1,0 +1,31 @@
+services:
+  mongo:
+    image: mongo:8
+    ports: ["27017:27017"]
+    volumes:
+      - ./donnees:/donnees:ro
+      - ./docker/mongo-init:/docker-entrypoint-initdb.d:ro
+
+  neo4j:
+    image: neo4j:5
+    ports: ["7474:7474", "7687:7687"]
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?NEO4J_PASSWORD manquant dans .env}
+      NEO4J_PLUGINS: '["apoc"]'
+      NEO4J_apoc_import_file_enabled: "true"
+    volumes:
+      - ./donnees:/import:ro
+
+  neo4j-init:
+    image: neo4j:5
+    depends_on: [neo4j]
+    restart: "no"
+    environment:
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD}
+    volumes:
+      - ./docker/neo4j-init.cypher:/init.cypher:ro
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        until cypher-shell -a bolt://neo4j:7687 -u neo4j -p "$$NEO4J_PASSWORD" "RETURN 1" >/dev/null 2>&1; do sleep 3; done
+        cypher-shell -a bolt://neo4j:7687 -u neo4j -p "$$NEO4J_PASSWORD" -f /init.cypher
